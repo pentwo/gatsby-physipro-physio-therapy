@@ -12,16 +12,7 @@ import { useLanguage } from "@/i18n";
 const HomeCarePage: React.FC<PageProps> = () => {
   const { t } = useLanguage();
 
-  const HC_ITEMS = [
-    t.homeCare.item1,
-    t.homeCare.item2,
-    t.homeCare.item3,
-    t.homeCare.item4,
-    t.homeCare.item5,
-    t.homeCare.item6,
-    t.homeCare.item7,
-    t.homeCare.item8,
-  ];
+  const HC_ITEMS = t.homeCare.items;
 
   const STEPS = [
     { n: "01", t: t.homeCare.step1Title, d: t.homeCare.step1Desc },
@@ -37,6 +28,15 @@ const HomeCarePage: React.FC<PageProps> = () => {
         title={t.homeCare.title}
         lede={t.homeCare.lede}
       />
+      <Box className="wrap" style={{ marginTop: -24, marginBottom: 8 }}>
+        <Box style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+          {t.homeCare.fundingLabels.map((label) => (
+            <span key={label} className="pill">
+              {label}
+            </span>
+          ))}
+        </Box>
+      </Box>
 
       <Box component="section" className="s">
         <Box className="wrap hc-grid">
@@ -48,7 +48,7 @@ const HomeCarePage: React.FC<PageProps> = () => {
               imgStyle={{ objectFit: "cover" }}
             />
             <Box className="hc-radius">
-              <Box className="v">25 km</Box>
+              <Box className="v">40 km</Box>
               <Box className="l">{t.homeCare.radiusLabel}</Box>
             </Box>
           </Box>
@@ -60,6 +60,15 @@ const HomeCarePage: React.FC<PageProps> = () => {
             <Text className="lede" style={{ marginTop: 18 }}>
               {t.homeCare.whatLede}
             </Text>
+            <Text style={{ marginTop: 14, color: "var(--ink-2)" }}>
+              {t.homeCare.whatLede2}
+            </Text>
+            <Title
+              order={3}
+              style={{ fontFamily: "var(--serif)", fontSize: 22, marginTop: 28 }}
+            >
+              {t.homeCare.areasTitle}
+            </Title>
             <Box component="ul" className="hc-list">
               {HC_ITEMS.map((item) => (
                 <li key={item}>{item}</li>

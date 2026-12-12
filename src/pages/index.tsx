@@ -77,8 +77,12 @@ const IndexPage: React.FC<PageProps> = () => {
               {t.hero.titlePart1}
               <br />
               {t.hero.titlePart2} <em className="italic-violet">{t.hero.titlePart3}</em>
-              <br />
-              {t.hero.titlePart4}
+              {t.hero.titlePart4 && (
+                <>
+                  <br />
+                  {t.hero.titlePart4}
+                </>
+              )}
             </Title>
             <Text className="lede" style={{ marginTop: 28 }}>
               {t.hero.lede}

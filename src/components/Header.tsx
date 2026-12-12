@@ -19,6 +19,7 @@ export const Header: React.FC<HeaderProps> = ({ active = "" }) => {
     { href: "/treatments", label: t.nav.treatments, key: "treatments" },
     { href: "/nkt", label: t.nav.nkt, key: "nkt" },
     { href: "/home-care", label: t.nav.homeCare, key: "homecare" },
+    { href: "/payment", label: t.nav.payment, key: "payment" },
     { href: "/contact", label: t.nav.contact, key: "contact" },
   ];
 

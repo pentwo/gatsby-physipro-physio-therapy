@@ -68,6 +68,7 @@ const AboutPage: React.FC<PageProps> = () => {
             <Text>{t.about.bioPara1}</Text>
             <Text>{t.about.bioPara2}</Text>
             <Text>{t.about.bioPara3}</Text>
+            {t.about.bioPara4 && <Text>{t.about.bioPara4}</Text>}
             <Box className="lang-line">
               <span className="l">{t.about.speaksLabel}</span>
               <span className="v" style={{ fontStyle: "italic" }}>

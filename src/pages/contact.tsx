@@ -118,6 +118,10 @@ const ContactPage: React.FC<PageProps> = () => {
                       <Box className="t">9:00–17:00</Box>
                     </Box>
                     <Box>
+                      <Box className="d">{t.contact.fri}</Box>
+                      <Box className="t">9:00–17:00</Box>
+                    </Box>
+                    <Box>
                       <Box className="d">{t.contact.sat}</Box>
                       <Box className="t">9:00–13:00</Box>
                     </Box>
@@ -133,20 +137,22 @@ const ContactPage: React.FC<PageProps> = () => {
         </Box>
       </Box>
 
-      {/* Home visit + telehealth row */}
+      {/* In-clinic + home visit row */}
       <Box component="section" className="s">
         <Box className="wrap">
           <Grid gutter={24}>
             {[
               {
+                eyebrow: t.contact.inClinicEyebrow,
+                title: t.contact.clinic,
+                desc: t.contact.clinicDesc,
+                cta: t.contact.bookClinic,
+              },
+              {
+                eyebrow: t.contact.offSiteEyebrow,
                 title: t.contact.homeVisits,
                 desc: t.contact.homeVisitsDesc,
                 cta: t.contact.requestHomeVisit,
-              },
-              {
-                title: t.contact.telehealth,
-                desc: t.contact.telehealthDesc,
-                cta: t.contact.bookTelehealth,
               },
             ].map((c) => (
               <Grid.Col key={c.title} span={{ base: 12, md: 6 }}>
@@ -158,7 +164,7 @@ const ContactPage: React.FC<PageProps> = () => {
                     padding: 32,
                   }}
                 >
-                  <Eyebrow>{t.contact.offSiteEyebrow}</Eyebrow>
+                  <Eyebrow>{c.eyebrow}</Eyebrow>
                   <Title
                     order={3}
                     style={{

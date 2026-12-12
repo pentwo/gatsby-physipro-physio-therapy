@@ -100,6 +100,7 @@ export const Footer: React.FC = () => {
             <FooterLink to="/treatments">{t.nav.treatments}</FooterLink>
             <FooterLink to="/nkt">{t.nav.nkt}</FooterLink>
             <FooterLink to="/home-care">{t.nav.homeCare}</FooterLink>
+            <FooterLink to="/payment">{t.nav.payment}</FooterLink>
           </Box>
 
           <Box>
