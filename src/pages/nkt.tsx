@@ -3,7 +3,7 @@ import type { HeadFC, PageProps } from "gatsby";
 import { StaticImage } from "gatsby-plugin-image";
 import { Link } from "gatsby";
 import { Box, Title, Text, Grid, Anchor } from "@mantine/core";
-import { IconArrowRight, IconCreditCard } from "@tabler/icons-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { Layout } from "@/components/Layout";
 import { Seo } from "@/components/Seo";
 import { Eyebrow, Crumbs, CtaBand } from "@/components/ui";
@@ -26,16 +26,6 @@ const NktPage: React.FC<PageProps> = () => {
     { t: t.nkt.who4Title, d: t.nkt.who4Desc },
     { t: t.nkt.who5Title, d: t.nkt.who5Desc },
     { t: t.nkt.who6Title, d: t.nkt.who6Desc },
-  ];
-
-  const PAYMENT = [
-    { n: t.nkt.pay1, s: t.nkt.pay1Sub },
-    { n: t.nkt.pay2, s: t.nkt.pay2Sub },
-    { n: t.nkt.pay3, s: t.nkt.pay3Sub },
-    { n: t.nkt.pay4, s: t.nkt.pay4Sub },
-    { n: t.nkt.pay5, s: t.nkt.pay5Sub },
-    { n: t.nkt.pay6, s: t.nkt.pay6Sub },
-    { n: t.nkt.pay7, s: t.nkt.pay7Sub },
   ];
 
   return (
@@ -167,32 +157,6 @@ const NktPage: React.FC<PageProps> = () => {
               </Grid.Col>
             ))}
           </Grid>
-        </Box>
-      </Box>
-
-      {/* Payment */}
-      <Box component="section" className="s">
-        <Box className="wrap">
-          <Box className="s-head">
-            <Box>
-              <Eyebrow>{t.nkt.paymentEyebrow}</Eyebrow>
-              <Title order={2} className="h-section" style={{ marginTop: 18 }}>
-                {t.nkt.paymentTitle}
-              </Title>
-            </Box>
-            <Text className="lede">
-              {t.nkt.paymentLede}
-            </Text>
-          </Box>
-          <Box className="pay-grid">
-            {PAYMENT.map((p) => (
-              <Box key={p.n} className="pay">
-                <IconCreditCard size={30} className="ico" />
-                <Text className="name">{p.n}</Text>
-                <Text className="sub">{p.s}</Text>
-              </Box>
-            ))}
-          </Box>
         </Box>
       </Box>
 
