@@ -125,7 +125,7 @@ export const Footer: React.FC = () => {
               {t.contact.email}
             </FooterExternalLink>
             <Text style={{ display: "block", fontSize: 14, padding: "4px 0" }}>
-              Tue · Thu · Sat
+              {t.contact.duncraigDays}
             </Text>
           </Box>
         </Box>

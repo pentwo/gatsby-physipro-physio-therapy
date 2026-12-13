@@ -1396,7 +1396,7 @@ body {
 
 .loc .hours {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 10px;
   margin-top: 6px;
 }
@@ -1419,6 +1419,12 @@ body {
 .loc .hours .t {
   font-size: 13px;
   color: white;
+}
+
+@media (max-width: 540px) {
+  .loc .hours {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 .loc-cta {
